@@ -1,5 +1,5 @@
-Naš projekt je namenjen razvoju aplikacije, ki uporabnikom omogoča nadzor nad Spotify z uporabo prepoznavanja gest in glasu. Spodaj boste našli informacije o ciljih projekta, tehnologijah, ki jih uporabljamo, in navodilih za namestitev.
-Cilj našega projekta je omogočiti uporabnikom, da enostavno upravljajo s Spotify-em brez potrebe po fizičnem stiku z napravami. S tem želimo povečati varnost in dostopnost med vožnjo.
+Naš projekt je namenjen razvoju aplikacije, ki uporabnikom omogoča nadzor nad Spotify z uporabo prepoznavanja gest in glasu. Cilj našega projekta je omogočiti uporabnikom, da enostavno upravljajo s Spotify-em brez potrebe po fizičnem stiku z napravami. S tem želimo povečati varnost in dostopnost med vožnjo.
+Spodaj boste našli informacije o ciljih projekta, tehnologijah, ki jih uporabljamo, in navodilih za namestitev.
 
 ***
 Vsebina:
