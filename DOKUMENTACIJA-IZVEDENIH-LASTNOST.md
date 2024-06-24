@@ -7,7 +7,7 @@ Za komunikacijo s Spotifyjem smo uporabili Spotify-API. Ker smo se odločili, da
 # Slike in Anotacija
 V sklopu predmeta SIS smo sproti posneli slike gest, na koncu smo jih zbrali okoli 700. Slike so bile raznolike, nekatere z obrazi, nekatere brez, ter z vsemi možnimi gestami in na različnih lokacijah. Te slike smo anotirali z orodjem CVAT.
 # Augmentacija
-Vsako izmed teh slik smo dvakrat avgmentirali, da smo pridobili 2x več slik. Te augmentacije so vključevale spremembo kontrasta, motion blur, RGB shift, odrezovanje, transformacije...
+Vsako izmed teh slik smo dvakrat avgmentirali, da smo pridobili 2x več slik. Te augmentacije so vključevale spremembo kontrasta, motion blur, RGB shift, odrezovanje, transformacije... Augmentirali smo tudi zvočne posnetke za pitch shift, gaussian noise in time stretch za večjo učno množico.
 # Komunikacija med aplikacijo in prejemnikom
 Z uporabo MQTT smo ustvarili povezavo med aplikacijo in prejemnikom, kjer aplikacija pošilja prepoznane geste. Namen tega je pridobiti statistiko o prepoznanih gestah. To smo omogočili z uporabo Dockerja in OpenVPN, kjer morata biti aplikacija in prejemnik na istem omrežju. Oba se povežeta na Docker.
 # Uporaba Grafane za prikaz prošenj
