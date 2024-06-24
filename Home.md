@@ -5,5 +5,5 @@ Cilj našega projekta je omogočiti uporabnikom, da enostavno upravljajo s Spoti
 Vsebina:
 1. [Dokumentacija izvedenih lastnosti](https://github.com/crazycake919/Prepoznavanje-gest-v-avtonomni-voznji/wiki/DOKUMENTACIJA-IZVEDENIH-LASTNOSTI)
 2. [Ključni primeri uporabe](https://github.com/crazycake919/Prepoznavanje-gest-v-avtonomni-voznji/wiki/KLJUČNI-PRIMERI-UPORABE)
-3. [Navodila za namestitev in prijavo v sistem](https://github.com/crazycake919/Prepoznavanje-gest-v-avtonomni-voznji/wiki/NAVODILA-ZA-NAMESTITEV-IN PRIJAVO-V-SISTEM)
+3. [Navodila za namestitev in prijavo v sistem](https://github.com/crazycake919/Prepoznavanje-gest-v-avtonomni-voznji/wiki/NAVODILA-ZA-NAMESTITEV-IN-PRIJAVO-V-SISTEM)
 4. [Projektne specifikacije](https://github.com/crazycake919/Prepoznavanje-gest-v-avtonomni-voznji/wiki/PROJEKTNE-SPECIFIKACIJE)
