@@ -1,0 +1,1 @@
+Začetna stran wiki
